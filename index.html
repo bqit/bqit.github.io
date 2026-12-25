@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pietro Battistini, byte</title>
+<meta name="description" content="Personal site of Pietro Battistini (byte), game and web developer in Pisa, Italy.">
+<meta name="theme-color" content="#151515">
+<meta property="og:title" content="Pietro Battistini, byte">
+<meta property="og:description" content="Games, 3D models, music and websites from Pisa, Italy.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+// pick the language before the first paint
+(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='it'&&l!=='en')l=/^it/i.test(navigator.language)?'it':'en';document.documentElement.lang=l})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="it">Vai al contenuto</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<header>
+  <a class="mark" href="#top" aria-label="byte">{ : ) }</a>
+  <nav>
+    <a href="#games"><span lang="en">Games</span><span lang="it">Giochi</span></a>
+    <a href="#three-d">3D</a>
+    <a href="#gallery"><span lang="en">Gallery</span><span lang="it">Galleria</span></a>
+    <a href="#music"><span lang="en">Music</span><span lang="it">Musica</span></a>
+    <a href="#about"><span lang="en">About</span><span lang="it">Su di me</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="it">Contatti</span></a>
+  </nav>
+  <button id="lang" type="button"><span lang="en">Italiano</span><span lang="it">English</span></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="coin" tabindex="0" role="img" aria-label="byte logo on a spinning coin"></canvas>
+  <div class="intro">
+    <h1>Pietro Battistini</h1>
+    <p class="lead"><span lang="en">I’m byte. I make games, 3D things, music and websites.</span><span lang="it">Sono byte. Faccio giochi, cose in 3D, musica e siti web.</span></p>
+    <dl>
+      <div class="row"><dt><span lang="en">Location</span><span lang="it">Dove</span></dt><dd><span lang="en">Pisa, Italy</span><span lang="it">Pisa, Italia</span></dd></div>
+      <div class="row"><dt><span lang="en">Studying</span><span lang="it">Studio</span></dt><dd><span lang="en">Computer Science, University of Pisa</span><span lang="it">Informatica, Università di Pisa</span></dd></div>
+      <div class="row"><dt>Game.dev</dt><dd>Myocrash</dd></div>
+      <div class="row"><dt>Web.dev</dt><dd>WebAce</dd></div>
+    </dl>
+    <p class="hint"><span lang="en">Drag the coin to spin it.</span><span lang="it">Trascina la moneta per farla girare.</span></p>
+  </div>
+</section>
+
+<section id="games">
+  <h2><span lang="en">Games</span><span lang="it">Giochi</span></h2>
+  <p class="hint tip"><span lang="en">Press any picture to see it as it really is, then use the corner symbol to enlarge it.</span><span lang="it">Premi un’immagine per vederla com’è davvero, poi usa il simbolo nell’angolo per ingrandirla.</span></p>
+  <article class="wide">
+    <button class="art pano" type="button" aria-pressed="false" data-media="media/this-is-cover.webp" data-alt-en="This Is, cover art" data-alt-it="This Is, copertina"></button>
+    <div class="shots">
+    <button class="art" type="button" aria-pressed="false" data-media="media/this-is-battle.webp" data-alt-en="This Is, a battle" data-alt-it="This Is, un combattimento"></button>
+    <button class="art" type="button" aria-pressed="false" data-media="media/this-is-map.webp" data-alt-en="This Is, the crashed train" data-alt-it="This Is, il treno schiantato"></button>
+    <button class="art" type="button" aria-pressed="false" data-media="media/this-is-wallace.webp" data-alt-en="This Is, talking to Wallace" data-alt-it="This Is, un dialogo con Wallace"></button>
+    <button class="art" type="button" aria-pressed="false" data-media="media/this-is-wheel.webp" data-alt-en="This Is, the prize wheel" data-alt-it="This Is, la ruota dei premi"></button>
+    </div>
+    <div class="split">
+      <div>
+        <h3>This Is</h3>
+        <p><span lang="en">A turn-based RPG about a boy who has forgotten everything except his hypochondria, in a world full of diseases, cells and germs. Fights raise his stress, and too much of it can stop his heart.</span><span lang="it">Un RPG a turni su un ragazzo che ha dimenticato tutto tranne la sua ipocondria, in un mondo pieno di malattie, cellule e germi. I combattimenti gli alzano lo stress, e troppo stress può fermargli il cuore.</span></p>
+        <p class="links"><a href="https://myocrash.itch.io/this-is"><span lang="en">Play the free demo</span><span lang="it">Gioca alla demo gratuita</span></a></p>
+      </div>
+      <dl>
+      <div class="row"><dt><span lang="en">Genre</span><span lang="it">Genere</span></dt><dd><span lang="en">Turn-based RPG</span><span lang="it">RPG a turni</span></dd></div>
+      <div class="row"><dt>Team</dt><dd>Myocrash</dd></div>
+      <div class="row"><dt><span lang="en">Made with</span><span lang="it">Fatto con</span></dt><dd>RPG Maker MZ</dd></div>
+      <div class="row"><dt>Demo</dt><dd><span lang="en">30 minutes, Windows</span><span lang="it">30 minuti, Windows</span></dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="side">
+    <button class="art wide169" type="button" aria-pressed="false" data-media="media/piattole.webp" data-alt-en="Piattole, a hand of cards on the table" data-alt-it="Piattole, una mano di carte sul tavolo"></button>
+    <div>
+      <h3>Piattole</h3>
+      <p><span lang="en">A bluffing card game for the browser, made for playing with friends. You pass a card face down and say which critter it is, and the other player decides whether to believe you.</span><span lang="it">Un gioco di carte e bluff da browser, nato per giocare tra amici. Passi una carta coperta, dici che bestiaccia è e l’altro decide se crederti.</span></p>
+      <dl>
+      <div class="row"><dt><span lang="en">Genre</span><span lang="it">Genere</span></dt><dd><span lang="en">Online bluffing game</span><span lang="it">Bluff online</span></dd></div>
+      <div class="row"><dt><span lang="en">Players</span><span lang="it">Giocatori</span></dt><dd><span lang="en">2 to 8, or bots</span><span lang="it">Da 2 a 8, o bot</span></dd></div>
+      <div class="row"><dt><span lang="en">Modes</span><span lang="it">Modalità</span></dt><dd>5</dd></div>
+      <div class="row"><dt><span lang="en">Made with</span><span lang="it">Fatto con</span></dt><dd>React, three.js, Node.js</dd></div>
+      </dl>
+      <p class="links"><a href="https://piattole.onrender.com"><span lang="en">Play Piattole</span><span lang="it">Gioca a Piattole</span></a></p>
+    </div>
+  </article>
+</section>
+
+<section id="three-d">
+  <h2><span lang="en">Models and sequences</span><span lang="it">Modelli e sequenze</span></h2>
+  <div class="grid">
+  <article>
+    <button class="art square" type="button" aria-pressed="false" data-media="media/endlessbot.webp" data-alt-en="EndlessBot, a round robot on four legs" data-alt-it="EndlessBot, un robot rotondo su quattro zampe"></button>
+    <h3>EndlessBot</h3>
+    <p><span lang="en">Model. A small four-legged robot, rigged and animated for Unreal Engine.</span><span lang="it">Modello. Un piccolo robot a quattro zampe, con rig e animazioni per Unreal Engine.</span></p>
+  </article>
+  <article>
+    <button class="art square" type="button" aria-pressed="false" data-media="media/endlessbot-walk.webp" data-video="media/endlessbot-walk.mp4" data-frames="36" data-fps="30" data-alt-en="EndlessBot walking" data-alt-it="EndlessBot che cammina"></button>
+    <h3><span lang="en">EndlessBot, walk</span><span lang="it">EndlessBot, camminata</span></h3>
+    <p><span lang="en">Sequence. It walks like a spider, one leg after the other.</span><span lang="it">Sequenza. Cammina come un ragno, una zampa dopo l’altra.</span></p>
+  </article>
+  <article>
+    <button class="art square" type="button" aria-pressed="false" data-media="media/stretchable-lady.webp" data-alt-en="Stretchable Lady standing on its hands" data-alt-it="Stretchable Lady in piedi sulle mani"></button>
+    <h3>Stretchable Lady</h3>
+    <p><span lang="en">Model. A two-metre horror creature that carries its weight on arms far too long.</span><span lang="it">Modello. Una creatura horror di due metri che si regge su braccia fin troppo lunghe.</span></p>
+  </article>
+  <article>
+    <button class="art square" type="button" aria-pressed="false" data-media="media/stretchable-lady-lurk.webp" data-video="media/stretchable-lady-lurk.mp4" data-frames="73" data-fps="20" data-alt-en="Stretchable Lady walking on its hands" data-alt-it="Stretchable Lady che cammina sulle mani"></button>
+    <h3><span lang="en">Stretchable Lady, lurking</span><span lang="it">Stretchable Lady, in agguato</span></h3>
+    <p><span lang="en">Sequence. It moves on its palms, and its feet never touch the ground.</span><span lang="it">Sequenza. Si muove sui palmi e i piedi non toccano mai terra.</span></p>
+  </article>
+  <article>
+    <button class="art" type="button" aria-pressed="false" data-media="media/stretchable-lady-chase.webp" data-video="media/stretchable-lady-chase.mp4" data-frames="42" data-fps="30" data-alt-en="Stretchable Lady running towards the camera" data-alt-it="Stretchable Lady che corre verso la camera"></button>
+    <h3><span lang="en">Stretchable Lady, chase</span><span lang="it">Stretchable Lady, inseguimento</span></h3>
+    <p><span lang="en">Sequence. The final run at the player, in a preview without hair.</span><span lang="it">Sequenza. La corsa finale verso il giocatore, in anteprima senza capelli.</span></p>
+  </article>
+  <article>
+    <button class="art" type="button" aria-pressed="false" data-media="media/stretchable-lady-wall-hit.webp" data-video="media/stretchable-lady-wall-hit.mp4" data-frames="47" data-fps="15" data-alt-en="Stretchable Lady hitting a wall during a chase" data-alt-it="Stretchable Lady che sbatte contro un muro"></button>
+    <h3><span lang="en">Stretchable Lady, wall hit</span><span lang="it">Stretchable Lady, urto</span></h3>
+    <p><span lang="en">Sequence. It takes a corner too fast, hits the wall and keeps coming.</span><span lang="it">Sequenza. Prende la curva troppo veloce, sbatte contro il muro e riparte.</span></p>
+  </article>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2><span lang="en">Gallery</span><span lang="it">Galleria</span></h2>
+  <!-- filled by script.js with every picture on the page -->
+  <div class="strip" id="strip" role="group"></div>
+  <div class="strip-nav">
+    <p class="hint"><span lang="en">Drag to browse, press a picture to see it in colour.</span><span lang="it">Trascina per scorrere, premi una foto per vederla a colori.</span></p>
+    <button id="prev" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7 1h2v2H7v2H5v2h2v2h2v2H7V9H5V7H3V5h2V3h2z"/></svg></button>
+    <button id="next" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M5 1H3v2h2v2h2v2H5v2H3v2h2V9h2V7h2V5H7V3H5z"/></svg></button>
+  </div>
+  <div class="gallery">
+  <article class="g-plaza">
+    <button class="art r-plaza" type="button" aria-pressed="false" data-media="media/endless-plaza-2022.webp" data-alt-en="Endless Plaza, a dark room with a neon sign" data-alt-it="Endless Plaza, una stanza buia con un’insegna al neon"></button>
+    <h3>Endless Plaza, 2022</h3>
+    <p><span lang="en">My first attempt at the game.</span><span lang="it">Il mio primo tentativo del gioco.</span></p>
+  </article>
+  <article class="g-app">
+    <button class="art r-phone" type="button" aria-pressed="false" data-media="media/app-profile.webp" data-alt-en="A profile screen in a phone app" data-alt-it="La schermata profilo di un’app"></button>
+    <h3><span lang="en">App profile</span><span lang="it">Profilo di un’app</span></h3>
+    <p><span lang="en">The profile page of an app that doesn’t exist, made in React Native.</span><span lang="it">La pagina profilo di un’app che non esiste, fatta in React Native.</span></p>
+  </article>
+  <article class="g-menu">
+    <button class="art wide169" type="button" aria-pressed="false" data-media="media/main-menu.webp" data-alt-en="A main menu over a red sunset at sea" data-alt-it="Un menu principale su un tramonto rosso in mare"></button>
+    <h3><span lang="en">Main menu</span><span lang="it">Menu principale</span></h3>
+    <p><span lang="en">A test in Unreal Engine.</span><span lang="it">Una prova in Unreal Engine.</span></p>
+  </article>
+  <article class="g-login">
+    <button class="art wide169" type="button" aria-pressed="false" data-media="media/login.webp" data-alt-en="A login page with yellow buttons" data-alt-it="Una pagina di login con pulsanti gialli"></button>
+    <h3>Login</h3>
+    <p><span lang="en">A login page for a website.</span><span lang="it">La pagina di accesso di un sito.</span></p>
+  </article>
+  <article class="g-bot">
+    <button class="art " type="button" aria-pressed="false" data-media="media/endlessbot-old.webp" data-alt-en="The earlier EndlessBot model with its rig" data-alt-it="Il modello precedente di EndlessBot con il rig"></button>
+    <h3><span lang="en">EndlessBot, before</span><span lang="it">EndlessBot, prima</span></h3>
+    <p><span lang="en">The previous version of the model, with its rig.</span><span lang="it">La versione precedente del modello, con il rig.</span></p>
+  </article>
+  <article class="g-liminal">
+    <button class="art " type="button" aria-pressed="false" data-media="media/liminal.webp" data-frames="40" data-fps="12" data-pingpong data-video="media/liminal.mp4" data-sound data-alt-en="A dim room with a lamp and an armchair" data-alt-it="Una stanza in penombra con una lampada e una poltrona"></button>
+    <h3><span lang="en">Liminal space</span><span lang="it">Spazio liminale</span></h3>
+    <p><span lang="en">A walk through an empty house, with an eerie Levi’s ad on TV. Open it large to hear the sound.</span><span lang="it">Un giro in una casa vuota, con uno spot inquietante di Levi’s in TV. Ingrandiscilo per sentire l’audio.</span></p>
+  </article>
+  </div>
+</section>
+
+<section id="music">
+  <h2><span lang="en">Music</span><span lang="it">Musica</span></h2>
+  <h3><span lang="en">Soundtracks</span><span lang="it">Colonne sonore</span></h3>
+  <ul class="tracks">
+    <li class="track" data-src="media/audio/BATTLEAGAINSTADORK.m4a">
+      <button class="play" type="button" aria-label="Play BATTLE AGAINST A DORK"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>BATTLE AGAINST A DORK</h4><p>Soundtrack</p></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="BATTLE AGAINST A DORK" aria-valuemin="0" aria-valuemax="89" aria-valuenow="0"></canvas>
+      <span class="time">1:29</span>
+    </li>
+    <li class="track" data-src="media/audio/BATTLE-UNDERWATERDORKS.m4a">
+      <button class="play" type="button" aria-label="Play BATTLE: UNDERWATER DORKS"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>BATTLE: UNDERWATER DORKS</h4><p><span lang="en">Soundtrack, alternative first version</span><span lang="it">Soundtrack, prima versione alternativa</span></p></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="BATTLE: UNDERWATER DORKS" aria-valuemin="0" aria-valuemax="73" aria-valuenow="0"></canvas>
+      <span class="time">1:13</span>
+    </li>
+    <li class="track" data-src="media/audio/AMBIENTMUSIC.mp3">
+      <button class="play" type="button" aria-label="Play AMBIENTMUSIC"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>AMBIENTMUSIC</h4><p><span lang="en">Ambient soundtrack</span><span lang="it">Soundtrack ambient</span></p></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="AMBIENTMUSIC" aria-valuemin="0" aria-valuemax="183" aria-valuenow="0"></canvas>
+      <span class="time">3:02</span>
+    </li>
+  </ul>
+  <h3>Membrane Collection</h3>
+  <ul class="tracks">
+    <li class="track" data-src="media/audio/LATENIGHTFINDS.mp3">
+      <button class="play" type="button" aria-label="Play LATE NIGHT FINDS"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>LATE NIGHT FINDS</h4></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="LATE NIGHT FINDS" aria-valuemin="0" aria-valuemax="140" aria-valuenow="0"></canvas>
+      <span class="time">2:19</span>
+    </li>
+    <li class="track" data-src="media/audio/MORNINGBREEZE.mp3">
+      <button class="play" type="button" aria-label="Play MORNING BREEZE"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>MORNING BREEZE</h4></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="MORNING BREEZE" aria-valuemin="0" aria-valuemax="140" aria-valuenow="0"></canvas>
+      <span class="time">2:19</span>
+    </li>
+    <li class="track" data-src="media/audio/NATUREGREENINSECTS.mp3">
+      <button class="play" type="button" aria-label="Play NATURE GREEN INSECTS"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+      <div class="name"><h4>NATURE GREEN INSECTS</h4></div>
+      <canvas class="wave" tabindex="0" role="slider" aria-label="NATURE GREEN INSECTS" aria-valuemin="0" aria-valuemax="176" aria-valuenow="0"></canvas>
+      <span class="time">2:56</span>
+    </li>
+  </ul>
+  <p class="links"><a href="https://on.soundcloud.com/GQmGFCaIrBQWKWBVn1"><span lang="en">Listen to the collection on SoundCloud</span><span lang="it">Ascolta la raccolta su SoundCloud</span></a></p>
+</section>
+
+<section id="about">
+  <h2><span lang="en">About</span><span lang="it">Su di me</span></h2>
+  <div class="cols">
+    <div><h3>Stack</h3>
+    <dl>
+      <div class="row"><dt><span lang="en">Languages</span><span lang="it">Linguaggi</span></dt><dd>TypeScript, JavaScript, C++, C, Java</dd></div>
+      <div class="row"><dt>Scripting</dt><dd>Python, Lua, Bash</dd></div>
+      <div class="row"><dt>Web</dt><dd>React, Node.js, Angular, PostgreSQL</dd></div>
+      <div class="row"><dt><span lang="en">Games</span><span lang="it">Giochi</span></dt><dd>Unreal Engine 5, RPG Maker MZ</dd></div>
+      <div class="row"><dt>3D</dt><dd>Blender</dd></div>
+      <div class="row"><dt><span lang="en">Spoken</span><span lang="it">Lingue</span></dt><dd><span lang="en">Italian, English</span><span lang="it">Italiano, inglese</span></dd></div>
+    </dl></div>
+    <div><h3><span lang="en">Highlights</span><span lang="it">Traguardi</span></h3>
+    <dl>
+      <div class="row"><dt>OliCyber 2025</dt><dd><span lang="en">National finalist</span><span lang="it">Finalista nazionale</span></dd></div>
+      <div class="row"><dt><span lang="en">IT diploma</span><span lang="it">Diploma informatico</span></dt><dd>100/100</dd></div>
+      <div class="row"><dt>Erasmus+</dt><dd>Malta, 2024</dd></div>
+    </dl></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><span lang="en">Contact</span><span lang="it">Contatti</span></h2>
+  <a class="mail" href="mailto:byte@myocrash.com">byte@myocrash.com</a>
+  <p class="links"><a href="https://github.com/bqit">GitHub</a> <a href="https://www.linkedin.com/in/pietro-battistini-b9891a25">LinkedIn</a> <a href="https://t.me/bqiit">Telegram</a> <a href="https://on.soundcloud.com/GQmGFCaIrBQWKWBVn1">SoundCloud</a></p>
+</section>
+</main>
+<dialog id="box">
+  <div class="bar"><p id="box-name"></p><button id="box-close" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1h2v2H1zM3 3h2v2H3zM5 5h2v2H5zM7 7h2v2H7zM9 9h2v2H9zM9 1h2v2H9zM7 3h2v2H7zM3 7h2v2H3zM1 9h2v2H1z"/></svg></button></div>
+  <div id="stage"></div>
+  <div class="controls" id="controls">
+    <button id="box-play" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-play" d="M2 1h2v1h2v1h2v1h2v1h1v2h-1v1H8v1H6v1H4v1H2z"/><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button>
+    <input id="box-line" type="range" min="0" max="1000" value="0" step="1">
+    <span id="box-time"></span>
+    <span class="volume" id="box-volume"><button id="box-mute" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 4h2V3h1V2h1V1h1v10H5v-1H4V9H3V8H1z"/><path class="i-waves" d="M7 4h1v4H7zM9 2h1v1h1v6h-1v1H9V9h1V3H9z"/></svg></button><input id="box-level" type="range" min="0" max="100" value="100"></span>
+  </div>
+</dialog>
+<script src="coin-data.js"></script>
+<script src="tracks.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
